@@ -2,7 +2,7 @@
 
 AGY is an experimental Windows bridge that helps Codex coordinate tasks with an Antigravity Desktop conversation. The bridge sends a request and waits locally for a response, allowing Codex to review the result.
 
-> **Experimental:** Desktop integration relies on internal application interfaces. Connection and sending may fail when those interfaces change. The source folders are not yet published in this repository, and the launcher has not been validated on a clean Windows installation.
+> **Experimental:** Desktop integration relies on internal application interfaces. Connection and sending may fail when those interfaces change. The source is available as an archive, and the launcher has not been validated on a clean Windows installation.
 
 ## Requirements
 
@@ -47,3 +47,8 @@ For file or command work, explicitly request `code` mode and specify the workspa
 ## Privacy and project status
 
 The bridge keeps request and conversation records locally. Do not share credentials, private conversation content, local debug URLs, or sensitive logs in public issues. This is an unofficial experimental community project.
+
+
+## Source code
+
+Download [AGY-GitHub-source.zip](AGY-GitHub-source.zip) and extract it to access the `agy` and `codex-antigravity-bridge` folders. From the extracted `AGY-GitHub` directory, run `python build_bat.py` to build the self-contained launcher. The source is published as an archive, not as browsable folders in this repository.
